@@ -10,7 +10,7 @@ npm install react-pie-chart-explode
 
 ## Demo
 
-![Pie Chart Demo](https://raw.githubusercontent.com/yourusername/react-pie-chart-explode/main/demo.gif)
+![Pie Chart Demo](https://raw.githubusercontent.com/hoangNguyenAngelhack/react-pie-chart-explode/main/demo.gif)
 
 ## Usage
 
